@@ -1,0 +1,11 @@
+{
+  // Cloudflare Workers 静态资源部署配置
+  // 构建命令：npx quartz plugin install && npx quartz build
+  // 部署命令：npx wrangler deploy
+  "name": "obsidian-quartz",
+  "compatibility_date": "2026-12-31",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}
