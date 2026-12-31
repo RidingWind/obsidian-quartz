@@ -10,8 +10,8 @@ configuration:
   prefetch: viewport
   analytics: null
   locale: zh-CN
-  # 部署到 Cloudflare Pages 后，请将这里改成实际的 <项目名>.pages.dev 或自定义域名（不要带 https://）
-  baseUrl: leasing-kb.pages.dev
+  # 实际部署域名（不要带 https://）
+  baseUrl: leasing.finontology.tech
   ignorePatterns:
     - private
     - templates
