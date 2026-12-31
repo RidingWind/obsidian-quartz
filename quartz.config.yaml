@@ -11,7 +11,7 @@ configuration:
   analytics: null
   locale: zh-CN
   # 实际部署域名（不要带 https://）
-  baseUrl: leasing.finontology.tech
+  baseUrl: leasing.ridingwind.cn
   ignorePatterns:
     - private
     - templates
