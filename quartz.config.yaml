@@ -1,0 +1,76 @@
+# 金融租赁知识库站点配置（Quartz v5）
+# 通过 extends: default 复用官方默认配置，仅覆盖本知识库需要的部分。
+extends: default
+
+configuration:
+  pageTitle: 金融租赁知识库
+  pageTitleSuffix: " · 金融租赁知识库"
+  enableSPA: true
+  enablePopovers: true
+  prefetch: viewport
+  analytics: null
+  locale: zh-CN
+  # 部署到 Cloudflare Pages 后，请将这里改成实际的 <项目名>.pages.dev 或自定义域名（不要带 https://）
+  baseUrl: leasing-kb.pages.dev
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+  theme:
+    # 本地系统字体，不请求 Google Fonts，国内访问更快、构建更稳定
+    fontOrigin: local
+    cdnCaching: false
+    typography:
+      header: Schibsted Grotesk
+      body: Source Sans Pro
+      code: IBM Plex Mono
+  links:
+    markdownLinkResolution: shortest
+  contentIndex:
+    enableSiteMap: true
+    enableRSS: false
+
+plugins:
+  - source: "@quartz-community/obsidian-flavored-markdown"
+    enabled: true
+    options:
+      comments: true
+      highlight: true
+      wikilinks: true
+      callouts: true
+      mermaid: true
+      parseTags: true
+      parseBlockReferences: true
+      enableInHtmlEmbed: false
+      enableYouTubeEmbed: true
+      enableVideoEmbed: true
+      enableCheckbox: true
+    order: 40
+
+  - source: "@quartz-community/explorer"
+    enabled: true
+    options:
+      title: 目录
+      folderClickBehavior: link
+      folderDefaultState: open
+      useSavedState: true
+    layout:
+      position: left
+      priority: 50
+
+  - source: "@quartz-community/search"
+    enabled: true
+    options: {}
+    layout:
+      position: left
+      priority: 20
+      group: toolbar
+      groupOptions:
+        grow: true
+
+  - source: "@quartz-community/footer"
+    enabled: false
+
+  # Cloudflare Pages 不使用 CNAME 文件，关闭以免生成无意义的 CNAME
+  - source: "@quartz-community/cname"
+    enabled: false
