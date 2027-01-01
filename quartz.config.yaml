@@ -1,10 +1,10 @@
-# 金融租赁知识库站点配置（Quartz v5）
+# 金融知识库站点配置（Quartz v5）
 # 通过 extends: default 复用官方默认配置，仅覆盖本知识库需要的部分。
 extends: default
 
 configuration:
-  pageTitle: 金融租赁知识库
-  pageTitleSuffix: " · 金融租赁知识库"
+  pageTitle: 金融知识库
+  pageTitleSuffix: " · 金融知识库"
   enableSPA: true
   enablePopovers: true
   prefetch: viewport
